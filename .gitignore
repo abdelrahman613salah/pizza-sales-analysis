@@ -1,0 +1,16 @@
+# Raw dataset (download it from the link in the README)
+*.csv
+*.zip
+
+# Course presentation (not part of the code)
+*.pptx
+
+# Old stub generator; would overwrite the real notebook
+pizza_sales/generate_notebook.py
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
